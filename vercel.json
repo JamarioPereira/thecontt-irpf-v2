@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "app/api/upload-cliente/route.ts": { "maxDuration": 30 },
+    "app/api/upload-equipe/route.ts": { "maxDuration": 30 }
+  }
+}
